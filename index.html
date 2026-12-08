@@ -1373,7 +1373,7 @@ var MP4Box=(()=>{var _t=Object.defineProperty;var Ko=Object.getOwnPropertyDescri
 })();
 
 const WORKER_BASE = 'https://square-hat-1b70.mypantallacr.workers.dev/hls?u=';
-const PROXY_HOSTS = new Set(['reborned.cc', 'reborned.cc:8443', 'live-stream.iblups.com', 'stream.castr.com', 'mdstrm.com']);
+const PROXY_HOSTS = new Set(['reborned.cc', 'reborned.cc:8443', 'reborned.cc:8080', 'live-stream.iblups.com', 'stream.castr.com', 'mdstrm.com']);
 
 function isWorkerHlsUrl(u) { try { return /\/\/square-hat-1b70\.mypantallacr\.workers\.dev\/hls\?u=/i.test(String(u)); } catch { return false; } }
 function wrapWithWorker(u) { return WORKER_BASE + encodeURIComponent(String(u).trim()); }
